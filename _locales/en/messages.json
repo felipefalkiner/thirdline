@@ -1,0 +1,19 @@
+{
+  "extName": { "message": "GridCast - Frame Guide for Video Players" },
+  "extDescription": { "message": "Draws a rule-of-thirds grid over video players (Twitch, YouTube and any <video>)." },
+  "cmdToggle": { "message": "Show/hide the grid" },
+  "showGrid": { "message": "Show grid" },
+  "type": { "message": "Type" },
+  "modeThirds": { "message": "Rule of thirds" },
+  "modePhi": { "message": "Golden ratio" },
+  "color": { "message": "Color" },
+  "opacity": { "message": "Opacity" },
+  "thickness": { "message": "Thickness" },
+  "outline": { "message": "Dark outline" },
+  "center": { "message": "Center mark" },
+  "shortcut": { "message": "Shortcut:" },
+  "changeShortcut": { "message": "change" },
+  "noShortcut": { "message": "none" },
+  "language": { "message": "Language" },
+  "langAuto": { "message": "Automatic (browser)" }
+}

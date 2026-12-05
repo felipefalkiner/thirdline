@@ -1,0 +1,19 @@
+{
+  "extName": { "message": "GridCast - Guia de Enquadramento para Players de Vídeo" },
+  "extDescription": { "message": "Desenha a grade da regra dos terços sobre players de vídeo (Twitch, YouTube e qualquer <video>)." },
+  "cmdToggle": { "message": "Mostrar/ocultar a grade" },
+  "showGrid": { "message": "Mostrar grade" },
+  "type": { "message": "Tipo" },
+  "modeThirds": { "message": "Regra dos terços" },
+  "modePhi": { "message": "Proporção áurea" },
+  "color": { "message": "Cor" },
+  "opacity": { "message": "Opacidade" },
+  "thickness": { "message": "Espessura" },
+  "outline": { "message": "Contorno escuro" },
+  "center": { "message": "Marca central" },
+  "shortcut": { "message": "Atalho:" },
+  "changeShortcut": { "message": "alterar" },
+  "noShortcut": { "message": "nenhum" },
+  "language": { "message": "Idioma" },
+  "langAuto": { "message": "Automático (navegador)" }
+}

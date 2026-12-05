@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>GridCast</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      width: 260px;
+      padding: 14px 16px 12px;
+      font: 13px/1.4 system-ui, sans-serif;
+      background: #18181b;
+      color: #efeff1;
+    }
+    h1 { margin: 0 0 12px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+    h1 img { width: 20px; height: 20px; }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 9px 0; }
+    .row label { flex: 1; }
+    .main { padding-bottom: 10px; border-bottom: 1px solid #333; font-weight: 600; }
+    select, input[type="color"] { background: #26262c; color: inherit; border: 1px solid #3a3a42; border-radius: 4px; }
+    select { padding: 3px 4px; }
+    input[type="color"] { width: 40px; height: 24px; padding: 1px; }
+    input[type="range"] { width: 110px; }
+    output { width: 32px; text-align: right; font-variant-numeric: tabular-nums; color: #adadb8; }
+    .lang { margin-top: 12px; padding-top: 10px; border-top: 1px solid #333; }
+    footer { margin-top: 10px; padding-top: 10px; border-top: 1px solid #333; color: #adadb8; font-size: 12px; }
+    kbd { background: #26262c; border: 1px solid #3a3a42; border-radius: 3px; padding: 0 4px; font: 11px monospace; }
+    a { color: #bf94ff; cursor: pointer; }
+    fieldset { border: 0; margin: 0; padding: 0; }
+    fieldset:disabled { opacity: 0.45; }
+  </style>
+</head>
+<body>
+  <h1><img src="icons/icon32.png" alt="" />GridCast</h1>
+
+  <div class="row main">
+    <label for="enabled" data-i18n="showGrid"></label>
+    <input type="checkbox" id="enabled" />
+  </div>
+
+  <fieldset id="options">
+    <div class="row">
+      <label for="mode" data-i18n="type"></label>
+      <select id="mode">
+        <option value="thirds" data-i18n="modeThirds"></option>
+        <option value="phi" data-i18n="modePhi"></option>
+      </select>
+    </div>
+    <div class="row">
+      <label for="color" data-i18n="color"></label>
+      <input type="color" id="color" />
+    </div>
+    <div class="row">
+      <label for="opacity" data-i18n="opacity"></label>
+      <input type="range" id="opacity" min="0.1" max="1" step="0.05" />
+      <output id="opacityOut"></output>
+    </div>
+    <div class="row">
+      <label for="thickness" data-i18n="thickness"></label>
+      <input type="range" id="thickness" min="1" max="4" step="1" />
+      <output id="thicknessOut"></output>
+    </div>
+    <div class="row">
+      <label for="outline" data-i18n="outline"></label>
+      <input type="checkbox" id="outline" />
+    </div>
+    <div class="row">
+      <label for="center" data-i18n="center"></label>
+      <input type="checkbox" id="center" />
+    </div>
+  </fieldset>
+
+  <div class="row lang">
+    <label for="lang" data-i18n="language"></label>
+    <select id="lang">
+      <option value="auto" data-i18n="langAuto"></option>
+      <option value="pt_BR">Português (BR)</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+
+  <footer>
+    <span data-i18n="shortcut"></span> <kbd id="shortcut">—</kbd> · <a id="editShortcut" data-i18n="changeShortcut"></a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
