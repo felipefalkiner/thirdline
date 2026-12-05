@@ -1,4 +1,4 @@
-# GridCast — Frame Guide for Video Players
+# Thirdline — Frame Guide for Video Players
 
 A Chrome extension that draws a composition grid (rule of thirds or golden ratio) over any video player — Twitch, YouTube, embedded players, or any `<video>` on a page.
 
@@ -23,7 +23,7 @@ A Chrome extension that draws a composition grid (rule of thirds or golden ratio
 
 ## Privacy
 
-GridCast collects nothing and makes no network requests. Settings are stored locally with `chrome.storage.local`. It runs on all sites only so it can find video players wherever they are.
+Thirdline collects nothing and makes no network requests. Settings are stored locally with `chrome.storage.local`. It runs on all sites only so it can find video players wherever they are.
 
 ---
 
@@ -50,7 +50,7 @@ Extensão do Chrome que desenha uma grade de composição (regra dos terços ou 
 
 ### Privacidade
 
-O GridCast não coleta nada e não faz requisições de rede. As configurações ficam salvas localmente com `chrome.storage.local`. Ele roda em todos os sites só para encontrar players de vídeo onde quer que estejam.
+O Thirdline não coleta nada e não faz requisições de rede. As configurações ficam salvas localmente com `chrome.storage.local`. Ele roda em todos os sites só para encontrar players de vídeo onde quer que estejam.
 
 ## License
 

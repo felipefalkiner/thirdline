@@ -1,10 +1,10 @@
-// GridCast — desenha a grade da regra dos terços sobre cada <video> visível.
+// Thirdline — desenha a grade da regra dos terços sobre cada <video> visível.
 // Roda em todos os frames (all_frames), então alcança players embutidos em
 // iframes de outro domínio, como o player.twitch.tv.
 (() => {
   'use strict';
-  if (window.__gridCastLoaded) return;
-  window.__gridCastLoaded = true;
+  if (window.__thirdlineLoaded) return;
+  window.__thirdlineLoaded = true;
 
   const DEFAULTS = {
     enabled: true,
@@ -52,7 +52,7 @@
 
   function createOverlay() {
     const host = document.createElement('div');
-    host.setAttribute('data-gridcast', '');
+    host.setAttribute('data-thirdline', '');
     setImportant(host, {
       all: 'initial',
       position: 'fixed',

@@ -1,5 +1,5 @@
 {
-  "extName": { "message": "GridCast - Frame Guide for Video Players" },
+  "extName": { "message": "Thirdline - Frame Guide for Video Players" },
   "extDescription": { "message": "Draws a rule-of-thirds grid over video players (Twitch, YouTube and any <video>)." },
   "cmdToggle": { "message": "Show/hide the grid" },
   "showGrid": { "message": "Show grid" },

@@ -1,5 +1,5 @@
 {
-  "extName": { "message": "GridCast - Guia de Enquadramento para Players de Vídeo" },
+  "extName": { "message": "Thirdline - Guia de Enquadramento para Players de Vídeo" },
   "extDescription": { "message": "Desenha a grade da regra dos terços sobre players de vídeo (Twitch, YouTube e qualquer <video>)." },
   "cmdToggle": { "message": "Mostrar/ocultar a grade" },
   "showGrid": { "message": "Mostrar grade" },
