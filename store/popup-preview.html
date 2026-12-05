@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<title>Thirdline popup preview</title>
+</head>
+<body style="margin:0;background:#18181b">
+<script>
+  // Renderiza o popup.html real fora da extensão, com uma API "chrome" simulada.
+  const lang = new URLSearchParams(location.search).get('lang') === 'pt_BR' ? 'pt_BR' : 'en';
+  window.chrome = {
+    storage: {
+      local: {
+        get: () => Promise.resolve({
+          enabled: true, mode: 'phi', color: '#ffd54a', opacity: 0.85,
+          thickness: 2, outline: true, center: true, lang: 'auto',
+        }),
+        set: () => Promise.resolve(),
+      },
+      onChanged: { addListener() {} },
+    },
+    commands: { getAll: () => Promise.resolve([{ name: 'toggle-overlay', shortcut: 'Alt+Shift+G' }]) },
+    i18n: { getUILanguage: () => (lang === 'pt_BR' ? 'pt-BR' : 'en-US') },
+    runtime: { getURL: (p) => p }, // resolvido pelo <base href="../"> abaixo
+    tabs: { create() {} },
+  };
+  fetch('../popup.html')
+    .then((r) => r.text())
+    .then((html) => {
+      document.open();
+      document.write(html.replace('<head>', '<head><base href="../">'));
+      document.close();
+    });
+</script>
+</body>
+</html>
