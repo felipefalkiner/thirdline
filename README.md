@@ -20,7 +20,11 @@ A Chrome extension that draws a composition grid (rule of thirds or golden ratio
 |---|---|
 | ![Grid aligned to the picture, ignoring black bars](store/images/screenshot-2-en.png) | ![Golden ratio grid with the settings popup](store/images/screenshot-3-en.png) |
 
-## Install (unpacked)
+## Install
+
+Get it from the **[Chrome Web Store](https://chromewebstore.google.com/detail/thirdline-frame-guide-for/fiopancjlnljogahpnlnbeclkdhmolnf)**.
+
+### Unpacked (from source)
 
 1. Download or clone this repository.
 2. Open `chrome://extensions` and turn on **Developer mode**.
@@ -53,7 +57,11 @@ Extensão do Chrome que desenha uma grade de composição (regra dos terços ou 
 |---|---|
 | ![Grade alinhada à imagem, ignorando as faixas pretas](store/images/screenshot-2-pt.png) | ![Grade da proporção áurea com o popup de configurações](store/images/screenshot-3-pt.png) |
 
-### Instalação (sem compactação)
+### Instalação
+
+Instale pela **[Chrome Web Store](https://chromewebstore.google.com/detail/thirdline-frame-guide-for/fiopancjlnljogahpnlnbeclkdhmolnf)**.
+
+#### Sem compactação (a partir do código)
 
 1. Baixe ou clone este repositório.
 2. Abra `chrome://extensions` e ative o **Modo do desenvolvedor**.
